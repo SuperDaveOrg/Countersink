@@ -62,10 +62,10 @@ the maintainer has.
 - The first release built from a tag, by [RELEASING.md](RELEASING.md), and
   published as a GitHub release. The betas have no commit to point at, so
   this is a new version.
-- F-Droid: the recipe draft (`docs/fdroid/`) needs that release's version,
-  codes and commit, then a run of `tool/fdroid_build_test.sh` before it is
-  submitted. Its category, Habit Tracker, was checked against fdroiddata's
-  list on 2026-11-26.
+- F-Droid: 0.3.0 was submitted on 2026-12-16
+  ([fdroiddata !62651](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/62651))
+  and is waiting for its pipeline and review. The pipeline is the first test
+  that F-Droid's build matches ours.
 - Hosted Weblate, as Nexpill and Ebb have, once the repository is public;
   then the README gets its link and badge.
 - Native speakers to check the six translations, which are first drafts.

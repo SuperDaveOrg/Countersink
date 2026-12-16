@@ -249,7 +249,7 @@ version needs identical changelogs at `<code>1.txt`, `<code>2.txt` and
 
 ## F-Droid
 
-The recipe is drafted in [fdroid/com.superdavelab.countersink.yml](fdroid/com.superdavelab.countersink.yml).
+The recipe is in [fdroid/com.superdavelab.countersink.yml](fdroid/com.superdavelab.countersink.yml).
 It follows fdroiddata's `templates/build-flutter.yml` and has no comments,
 because fdroiddata wants none, so the reasoning lives here:
 
@@ -279,9 +279,11 @@ To submit: fork https://gitlab.com/fdroid/fdroiddata, add it as
 `metadata/com.superdavelab.countersink.yml` with the version fields, the commit
 and `AllowedAPKSigningKeys` set from a real release, and open a merge
 request. Check `Categories` against fdroiddata's current list first
-(`config/categories.yml` there): the draft's Habit Tracker was on it on
-2026-11-26. The draft still names 0.1.0, a beta built before there was a
-repository, which F-Droid can't build. After that, F-Droid finds new versions
+(`config/categories.yml` there): Habit Tracker was on it on
+2026-12-16, and the recipe names 0.3.0, the first release built from a tag.
+F-Droid now wants six months of public development before it takes an app,
+unless its author already maintains others there: name Ebb and Nexpill in the
+merge request, as its template asks. After that, F-Droid finds new versions
 from the tags on its own — no new merge request per release. Store text,
 screenshots and per-version changelogs come from `fastlane/metadata/android/`
 in this repo, keyed by version code.

@@ -177,10 +177,10 @@ default. [docs/privacy.md](docs/privacy.md) has the whole of it.
   statements. Countersink leads with the family's clay; other palettes are
   added as light/dark pairs in `CountersinkTheme.looks`. Its dark theme sits
   on true black, unlike Nexpill's and Ebb's slate, and there is no setting
-  for that: asked for on 2026-11-23, with the switch it replaced taken out. Card text colour
-  comes from the counter's own colour (`inkOn`), not from light or dark mode.
+  for that: asked for on 2026-11-23, with the switch it replaced taken out. Card text color
+  comes from the counter's own color (`inkOn`), not from light or dark mode.
 - The clay family is the app's own look and the palette offered first. A
-  counter's card may be any colour, blend into a second, and carry a pattern
+  counter's card may be any color, blend into a second, and carry a pattern
   (`lib/ui/counter_look.dart`); patterns stay faint so the number is what
   reads.
 

@@ -13,11 +13,12 @@ RepoType: git
 Repo: https://github.com/SuperDaveOrg/Countersink.git
 
 Builds:
-  - versionName: 0.1.0
-    versionCode: 1001
-    commit: COMMIT-OF-v0.1.0
+  - versionName: 0.3.0
+    versionCode: 3001
+    commit: f98097c219630a8aeb5e023f1502ac16f6c24cb4
     output: build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk
-    binary: https://github.com/SuperDaveOrg/Countersink/releases/download/v%v/countersink-%v-armeabi-v7a.apk
+    binary: 
+      https://github.com/SuperDaveOrg/Countersink/releases/download/v%v/countersink-%v-armeabi-v7a.apk
     srclibs:
       - flutter@stable
     prebuild:
@@ -41,15 +42,17 @@ Builds:
       - mv com.superdavelab.countersink $repo
       - pushd $repo
       - export PUB_CACHE=$(pwd)/.pub-cache
-      - $$flutter$$/bin/flutter build apk --release --split-per-abi --target-platform android-arm
+      - $$flutter$$/bin/flutter build apk --release --split-per-abi --target-platform
+        android-arm
       - popd
       - mv $repo com.superdavelab.countersink
 
-  - versionName: 0.1.0
-    versionCode: 1002
-    commit: COMMIT-OF-v0.1.0
+  - versionName: 0.3.0
+    versionCode: 3002
+    commit: f98097c219630a8aeb5e023f1502ac16f6c24cb4
     output: build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
-    binary: https://github.com/SuperDaveOrg/Countersink/releases/download/v%v/countersink-%v-arm64-v8a.apk
+    binary: 
+      https://github.com/SuperDaveOrg/Countersink/releases/download/v%v/countersink-%v-arm64-v8a.apk
     srclibs:
       - flutter@stable
     prebuild:
@@ -73,15 +76,17 @@ Builds:
       - mv com.superdavelab.countersink $repo
       - pushd $repo
       - export PUB_CACHE=$(pwd)/.pub-cache
-      - $$flutter$$/bin/flutter build apk --release --split-per-abi --target-platform android-arm64
+      - $$flutter$$/bin/flutter build apk --release --split-per-abi --target-platform
+        android-arm64
       - popd
       - mv $repo com.superdavelab.countersink
 
-  - versionName: 0.1.0
-    versionCode: 1003
-    commit: COMMIT-OF-v0.1.0
+  - versionName: 0.3.0
+    versionCode: 3003
+    commit: f98097c219630a8aeb5e023f1502ac16f6c24cb4
     output: build/app/outputs/flutter-apk/app-x86_64-release.apk
-    binary: https://github.com/SuperDaveOrg/Countersink/releases/download/v%v/countersink-%v-x86_64.apk
+    binary: 
+      https://github.com/SuperDaveOrg/Countersink/releases/download/v%v/countersink-%v-x86_64.apk
     srclibs:
       - flutter@stable
     prebuild:
@@ -105,7 +110,8 @@ Builds:
       - mv com.superdavelab.countersink $repo
       - pushd $repo
       - export PUB_CACHE=$(pwd)/.pub-cache
-      - $$flutter$$/bin/flutter build apk --release --split-per-abi --target-platform android-x64
+      - $$flutter$$/bin/flutter build apk --release --split-per-abi --target-platform
+        android-x64
       - popd
       - mv $repo com.superdavelab.countersink
 
@@ -118,5 +124,5 @@ VercodeOperation:
   - 10 * %c + 2
   - 10 * %c + 3
 UpdateCheckData: pubspec.yaml|version:\s.+\+(\d+)|.|version:\s(.+)\+
-CurrentVersion: 0.1.0
-CurrentVersionCode: 1003
+CurrentVersion: 0.3.0
+CurrentVersionCode: 3003
