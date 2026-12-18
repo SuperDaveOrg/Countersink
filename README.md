@@ -16,7 +16,9 @@ is a large number with minus on one side and plus on the other.
 </p>
 <p align="center"><sub>Screenshots use fictional data.</sub></p>
 
-**Public beta.** Download the latest release from
+**Public beta.** Get it on
+[F-Droid](https://f-droid.org/packages/com.superdavelab.countersink/), or
+download the latest release from
 [countersink.superdavelab.com](https://countersink.superdavelab.com/).
 
 ## Why Countersink exists

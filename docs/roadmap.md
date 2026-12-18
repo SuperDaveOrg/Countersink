@@ -62,10 +62,11 @@ the maintainer has.
 - The first release built from a tag, by [RELEASING.md](RELEASING.md), and
   published as a GitHub release. The betas have no commit to point at, so
   this is a new version.
-- F-Droid: 0.3.0 was submitted on 2026-12-16
-  ([fdroiddata !62651](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/62651))
-  and is waiting for its pipeline and review. The pipeline is the first test
-  that F-Droid's build matches ours.
+- F-Droid: accepted on 2026-12-18
+  ([fdroiddata !62651](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/62651)),
+  with 0.3.0 built to match our signed APKs. The website and the README
+  link its page. Left: deploy the website once that page is live on
+  f-droid.org. New versions are picked up from tags.
 - Hosted Weblate, as Nexpill and Ebb have, once the repository is public;
   then the README gets its link and badge.
 - Native speakers to check the six translations, which are first drafts.
